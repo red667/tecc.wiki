@@ -1,1 +1,7 @@
 Welcome to the tecc wiki!
+
+Our wikisite is on http://hackerspaces.org/wiki/TECC. Feel free to help to work on the project! if you have code send oit to my via email, for tecc and send me pull requests or just ask to be a collaborator!!
+
+cheers
+red667
+red667+remove+this+[at]gmail.com
